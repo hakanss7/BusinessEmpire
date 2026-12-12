@@ -15,6 +15,7 @@ Zamanla buradaki maddeleri tek tek ele alıp "eritiyoruz": bir fikir netleşince
 - [ ] Rakip yapay zekâ şirketleri: piyasada fiyatları etkileyen, tesis kuran, ihaleye giren rakipler
 - [ ] Oyun hedefleri / oyun sonu: kazanma koşulları (ör. belli bir servete ulaşmak, pazar payı, tüm şehirlerde varlık)
 - [ ] Rastgele olaylar: grev, kur şoku, liman kapanması, hasat kıtlığı, deprem gibi olaylar
+- [ ] Danışman önerilerini tek tuşla uygulama: Defne gibi danışmanların öneri kartına (ör. "Tiflis'te prefabrik al, Batum'da sat, birim başı ~$50 kâr") bir "Uygula" tuşu eklensin; basınca danışman alımı, sevkiyatı ve satışı kendisi yapsın
 - [ ] 
 
 ## 🛠️ Yapılacaklar
